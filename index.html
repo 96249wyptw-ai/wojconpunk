@@ -65,6 +65,12 @@
 </script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="bubbles" viewBox="85.69 142.77 253.45 138.86">
+    <path style="fill:var(--b1,#121212)" d="M 184.507812 209.527344 C 184.507812 188.695312 193.570312 169.953125 207.972656 157.019531 C 196.820312 148.582031 182.882812 143.625 167.78125 143.625 C 130.917969 143.625 101.027344 173.515625 101.027344 210.378906 C 101.027344 216.574219 101.957031 222.535156 103.503906 228.191406 L 85.691406 281.625 L 137.8125 269.929688 C 146.792969 274.5 157.015625 277.132812 167.78125 277.132812 C 183.347656 277.132812 197.671875 271.867188 208.980469 262.960938 C 193.957031 250.027344 184.507812 230.898438 184.507812 209.527344 "/>
+    <path style="fill:var(--b2,#f2b636)" d="M 335.578125 270.085938 C 335.578125 270.007812 333.640625 264.433594 331.242188 257.152344 C 328.839844 249.949219 325.898438 241.046875 323.808594 234.695312 C 323.339844 233.222656 322.878906 231.828125 321.5625 227.957031 C 322.953125 221.683594 323.808594 215.722656 323.808594 209.527344 C 323.808594 172.664062 293.914062 142.773438 257.050781 142.773438 C 240.167969 142.773438 224.683594 149.042969 212.910156 159.421875 C 199.046875 171.65625 190.296875 189.546875 190.296875 209.527344 C 190.296875 229.972656 199.511719 248.246094 213.917969 260.480469 C 225.609375 270.316406 240.632812 276.28125 257.050781 276.28125 C 264.097656 276.203125 271.765625 273.957031 278.039062 271.945312 C 281.988281 270.628906 285.242188 269.386719 287.253906 268.539062 L 327.988281 278.292969 L 339.140625 280.925781 Z M 283.382812 256.300781 C 282.917969 256.53125 282.140625 256.84375 281.289062 257.152344 C 279.433594 257.925781 276.878906 258.855469 274.011719 259.863281 C 268.359375 261.722656 261.234375 263.582031 257.050781 263.503906 C 243.964844 263.503906 231.960938 258.855469 222.589844 251.191406 L 222.589844 251.113281 C 221.351562 250.027344 220.035156 248.867188 218.875 247.703125 C 209.117188 237.871094 203.074219 224.472656 203.074219 209.527344 C 203.074219 194.578125 209.117188 181.105469 218.875 171.347656 C 219.804688 170.417969 220.808594 169.488281 221.816406 168.636719 C 231.265625 160.507812 243.578125 155.550781 257.050781 155.550781 C 272 155.550781 285.472656 161.589844 295.230469 171.347656 C 304.988281 181.105469 311.027344 194.578125 311.027344 209.527344 C 311.027344 215.023438 310.253906 220.367188 308.78125 226.796875 L 308.550781 228.035156 L 308.78125 229.351562 L 308.9375 230.203125 L 309.171875 230.746094 L 309.632812 232.292969 C 310.023438 233.609375 310.640625 235.390625 311.339844 237.484375 C 312.65625 241.664062 314.511719 247.085938 316.292969 252.507812 C 317.535156 256.222656 318.773438 259.941406 319.777344 263.191406 L 286.09375 255.140625 L 284.078125 255.992188 Z M 283.382812 256.300781 "/>
+  </symbol>
+</svg>
 
 <header class="site-header" id="siteHeader">
   <div class="bar">
@@ -86,19 +92,23 @@
 <main>
 
 <!-- ============ HERO ============ -->
-<section id="start" class="hero" aria-label="Jörg Wojtun mit gelbem Bengalo-Rauch über den Gleisen am Bonner Hauptbahnhof">
-  <div class="wrap">
-    <p class="kicker">Lean- &amp; Prozessberatung · Bonn / Rheinland</p>
-    <h1><span>Bleistift.</span><span>Papier.</span><span class="y">Taten.</span></h1>
-    <p class="lead">Ich bin Jörg Wojtun. Ich bringe Fluss in die Produktion von Mittelständlern und Hardware-Startups – mit über 20 Jahren Hallenerfahrung und ohne Folienschlacht.</p>
-    <p class="buzz"><s>Synergien heben</s> <s>Mindset-Transformation</s> <s>Quick Wins</s><br /><b>→ Verschwendung finden. Abstellen. Weitermachen.</b></p>
-    <div class="hero-ctas">
-      <a class="btn" href="#kontakt">20 Minuten Erstgespräch</a>
-      <a class="btn btn--ghost" href="#spektrum">Was ich mache ↓</a>
-      <a class="skip-music" href="#musiktipp">Nichts für mich – direkt zum Musiktipp 🎧</a>
+<section id="start" class="hero">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <p class="kicker">Lean- &amp; Prozessberatung · Bonn / Rheinland</p>
+      <h1><span>Bleistift.</span><span>Papier.</span><span><span class="mark">Taten.</span><sup class="fn">*</sup></span></h1>
+      <p class="lead">Ich bin Jörg Wojtun. Ich bringe Fluss in die Produktion von Mittelständlern und Hardware-Startups – mit über 20 Jahren Hallenerfahrung und ohne Folienschlacht.</p>
+      <p class="buzz"><s>Synergien heben</s> <s>Mindset-Transformation</s> <s>Quick Wins</s><br /><b>→ Verschwendung finden. Abstellen. Weitermachen.</b></p>
+      <div class="hero-ctas">
+        <a class="btn" href="#kontakt">20 Minuten Erstgespräch</a>
+        <a class="btn btn--ghost" href="#spektrum">Was ich mache ↓</a>
+      </div>
+      <p class="footnote">* In genau dieser Reihenfolge. Und wer gar keinen Bock auf Prozesse hat: <a href="#musiktipp">direkt zum Musiktipp 🎧</a></p>
+    </div>
+    <div class="hero-photo" role="img" aria-label="Jörg Wojtun im grauen Anzug auf einer Brücke über den Gleisen, mit gelbem Bengalo-Rauch in der erhobenen Hand">
+      <p class="hero-stamp" aria-hidden="true">„Ich brenne für das, was ich tue.“</p>
     </div>
   </div>
-  <p class="hero-stamp" aria-hidden="true">„Ich brenne für das, was ich tue.“</p>
   <div class="trust">
     <div class="wrap">
       <ul>
@@ -112,11 +122,10 @@
 </section>
 
 <!-- ============ KUNDEN-TICKER ============ -->
-<div class="ticker" aria-label="Kunden und Projektpartner">
-  <p class="ticker-label">Schon in der Halle gestanden bei</p>
-  <div class="ticker-track">
-    <span>Xylem</span><span>Ammann</span><span>SAACKE</span><span>Lungmetall</span><span>Engels &amp; Grossjohann</span><span>Auto Heinen</span><span>Creform</span><span>ENVIMA</span><span>OIY Solutions</span>
-    <span aria-hidden="true">Xylem</span><span aria-hidden="true">Ammann</span><span aria-hidden="true">SAACKE</span><span aria-hidden="true">Lungmetall</span><span aria-hidden="true">Engels &amp; Grossjohann</span><span aria-hidden="true">Auto Heinen</span><span aria-hidden="true">Creform</span><span aria-hidden="true">ENVIMA</span><span aria-hidden="true">OIY Solutions</span>
+<div class="ticker" aria-label="Kunden">
+  <div class="wrap">
+    <p class="ticker-label">Schon in der Halle gestanden bei</p>
+    <ul class="clients"><li>Xylem</li><li>Ammann</li><li>SAACKE</li><li>Lungmetall</li><li>Engels &amp; Grossjohann</li><li>OIY Solutions</li></ul>
   </div>
 </div>
 
@@ -136,7 +145,7 @@
           <div class="stat"><b>1</b><span>Betrieb aufgebaut – und sauber übergeben</span></div>
         </div>
         <div class="fbam">
-          <span class="seal" aria-hidden="true">FBAM</span>
+          <img class="sticker" src="assets/fbam-siegel.jpg" alt="FBAM-Aufkleber: Freitag – Bock auf Montag, WOJcon" width="140" height="185" loading="lazy" />
           <p><strong>Freitag – Bock auf Montag.</strong> Mein Maßstab: Prozesse, bei denen Team und Chefetage schon freitags Lust auf die nächste Woche haben – statt Frust über denselben Ärger.</p>
         </div>
       </div>
@@ -169,7 +178,7 @@
     <div class="services">
       <article class="svc">
         <svg viewBox="0 0 64 46" aria-hidden="true"><rect x="6" y="4" width="52" height="30" fill="none" stroke="#121212" stroke-width="5"/><path d="M20 34v9M44 34v9" stroke="#121212" stroke-width="5"/></svg>
-        <p class="tag">TIMWOOD + 1 = DOWNTIME</p>
+        <p class="tag">TIMWOOD + 1 = DOWNTIME**</p>
         <h3>Verschwendung finden</h3>
         <p>Transport, Bestände, Bewegung, Warten, Überproduktion, Überbearbeitung, Fehler – und die teuerste von allen: <strong>ungenutztes Know-how Ihrer Leute.</strong> Ich mache sie sichtbar. Dann stellen wir sie ab.</p>
       </article>
@@ -206,6 +215,7 @@
       </article>
     </div>
 
+    <p class="footnote">** TIMWOOD: die sieben klassischen Verschwendungsarten aus dem Toyota-Produktionssystem. Plus ungenutztes Talent ergibt DOWNTIME. Auf Japanisch heißt Verschwendung übrigens Muda – klingt netter, kostet genauso viel.</p>
     <div class="toolbox">
       <div>
         <h3>Der Werkzeugkasten</h3>
@@ -358,7 +368,7 @@
 <section id="faq" class="section--white anchor">
   <div class="wrap">
     <p class="kicker">06 · Fragen &amp; Antworten</p>
-    <h2>Klartext.</h2>
+    <h2 class="with-bubbles">Klartext. <svg class="bub-ico" aria-hidden="true"><use href="#bubbles"/></svg></h2>
     <div class="faq">
       <details>
         <summary>Was kostet eine Beratung?</summary>
@@ -396,7 +406,7 @@
 <section id="musiktipp" class="music anchor">
   <div class="wrap">
     <div class="music-card">
-      <div class="vinyl" aria-hidden="true"></div>
+      <div class="vinyl" aria-hidden="true"><span class="label"><svg><use href="#bubbles"/></svg></span></div>
       <div>
         <p class="kicker">Musiktipp · Weil Prozesse einen Beat brauchen</p>
         <p class="music-label" id="musicLabel">🎧 Auf den Ohren:</p>
@@ -420,7 +430,7 @@
 <section id="kontakt" class="contact anchor">
   <div class="wrap">
     <p class="kicker">07 · Kontakt</p>
-    <h2>Genug gelesen?</h2>
+    <div class="contact-head"><h2>Genug gelesen?</h2><svg class="bub-big" aria-hidden="true"><use href="#bubbles"/></svg></div>
     <p class="lead">Rufen Sie an oder schreiben Sie. 20 Minuten reichen für den ersten Schritt – Produktions-Check, ISO 9001:2026 oder Ihre Hardware-Idee.</p>
     <div class="contact-grid">
       <div>
