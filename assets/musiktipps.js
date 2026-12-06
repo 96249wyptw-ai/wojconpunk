@@ -24,16 +24,48 @@
    ============================================================ */
 var MUSIKTIPPS = [
   {
-    woche: "KW 47 · November 2026",
-    artist: "Westside Cowboy",
-    title: "„Kick Stones (The Boys)“",
-    meta: "LP „It Goes On“ (2026, Island Records) · Indie-Rock aus Manchester",
-    note: "Eröffnungs- und Leadsingle der Debüt-LP – rau, lean und bewusst unperfekt. Genau wie ein guter Prozess: klein anfangen, sauber spielen.",
-    links: [
-      { t: "YouTube", u: "https://www.youtube.com/watch?v=Hdx0uQR_Sro" },
-      { t: "Spotify", u: "https://open.spotify.com/track/6qIdkfxjme3OEkdgsA8ANp" },
-      { t: "Bandcamp (LP)", u: "https://westsidecowboy.bandcamp.com/album/it-goes-on" }
-    ],
+    woche: "",
+    artist: "Brooke Combe",
+    title: "„How Can I Tell You? (To Love Me More)“",
+    meta: "Single (2025)",
+    note: "",
+    links: [ { t: "Spotify", u: "https://open.spotify.com/search/Brooke%20Combe%20How%20Can%20I%20Tell%20You%3F%20%28To%20Love%20Me%20More%29" } ],
+    playlist: ""
+  },
+  {
+    woche: "",
+    artist: "USERS",
+    title: "„Pigs on Horses“",
+    meta: "LP „Welcome to Civilisation“ (2026)",
+    note: "",
+    links: [ { t: "Spotify", u: "https://open.spotify.com/search/USERS%20Pigs%20on%20Horses" } ],
+    playlist: ""
+  },
+  {
+    woche: "",
+    artist: "My First Time",
+    title: "„Every Version Of You“",
+    meta: "Single (2026)",
+    note: "",
+    links: [ { t: "Spotify", u: "https://open.spotify.com/search/My%20First%20Time%20Every%20Version%20Of%20You" } ],
+    playlist: ""
+  },
+  {
+    woche: "",
+    artist: "Leto.",
+    title: "„Zucken“",
+    meta: "Single (2026)",
+    note: "",
+    links: [ { t: "Spotify", u: "https://open.spotify.com/search/Leto.%20Zucken" } ],
+    playlist: ""
+  },
+  {
+    woche: "",
+    artist: "Ciara Lea",
+    title: "„FEEL IT“",
+    meta: "Single (2023)",
+    note: "",
+    links: [ { t: "Spotify", u: "https://open.spotify.com/search/Ciara%20Lea%20FEEL%20IT" } ],
     playlist: ""
   }
 ];
