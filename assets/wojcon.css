@@ -499,3 +499,21 @@ h2{font-size:clamp(30px,3.4vw,44px)}
 .look .look-row{font-size:12px}
 .look .cap{font-size:13.5px}
 @media (max-width:980px){ .macher-grid{grid-template-columns:1fr} }
+
+/* ---------- So starten wir: kompakter, Wegweiser als Hintergrundblatt ---------- */
+#angebot .wrap{position:relative}
+#angebot .angebot-head{display:block; position:static}
+#angebot .angebot-head h2{margin-bottom:28px}
+#angebot .photo--sign{position:absolute; top:-6px; right:24px; width:250px; margin:0; transform:rotate(5deg); z-index:0; opacity:.92}
+#angebot .kicker, #angebot h2, #angebot .flow, #angebot .pakete{position:relative; z-index:1}
+#angebot .flow{max-width:calc(100% - 300px); grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; margin:0 0 44px}
+#angebot .step{padding:0; display:grid; grid-template-columns:auto minmax(0,1fr); grid-template-rows:auto 1fr; column-gap:12px; align-items:start}
+#angebot .step::after{content:none}
+#angebot .step .num{grid-row:span 2; font-size:46px; line-height:1}
+#angebot .step h3{margin:14px 0 6px; font-size:20px}
+#angebot .step p{grid-column:2; margin:0; font-size:15.5px}
+@media (max-width:980px){
+  #angebot .flow{max-width:none; grid-template-columns:1fr; gap:20px}
+  #angebot .photo--sign{width:140px; top:0; opacity:.85}
+  #angebot .angebot-head h2{max-width:calc(100% - 150px)}
+}
