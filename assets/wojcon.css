@@ -181,7 +181,7 @@ h3{font-family:var(--body); font-weight:800; font-size:21px; line-height:1.25; c
 .services{display:grid; grid-template-columns:repeat(3,1fr); gap:26px}
 .svc{background:var(--white); border:2px solid var(--ink); box-shadow:var(--shadow); padding:26px 24px 22px; display:flex; flex-direction:column}
 .svc .fig{width:64px; height:56px; margin-bottom:14px; color:var(--ink); overflow:visible}
-.svc .fig--pfeil{height:46px; margin-top:10px}
+
 .svc .tag{font-family:var(--mono); font-weight:700; font-size:12.5px; text-transform:uppercase; color:var(--green); margin-bottom:4px}
 .svc p{font-size:16px; margin-bottom:10px}
 .svc--hot{background:var(--green-dark); color:#e3efe9; box-shadow:3px 3px 0 var(--ink)}
