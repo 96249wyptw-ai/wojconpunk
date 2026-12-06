@@ -482,3 +482,14 @@ h2{font-size:clamp(30px,3.4vw,44px)}
 /* SEO: Thema als Teil der H1, sieht aus wie die bisherige Kicker-Zeile */
 .hero h1 .h1-topic{font-family:var(--mono); font-weight:700; font-size:14px; line-height:1.4; letter-spacing:.08em; text-transform:uppercase; color:var(--yellow); margin:0 0 18px}
 .hero h1 .h1-topic::before{content:"// "; color:#fff}
+
+/* Der Macher: Zahlen + FBAM über die volle Breite */
+.macher-facts{margin-top:44px}
+.macher-facts .stats{grid-template-columns:repeat(4,minmax(0,1fr)); margin:0 0 30px}
+.macher-facts .fbam{margin-top:0}
+.macher-facts .fbam p{max-width:none; font-size:17px}
+.snaps{max-width:none; gap:30px}
+.snaps img{aspect-ratio:1/1}
+@media (max-width:720px){
+  .macher-facts .stats{grid-template-columns:1fr 1fr}
+}
