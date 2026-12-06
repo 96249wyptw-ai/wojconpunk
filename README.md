@@ -11,6 +11,7 @@ Statische Seite ohne Build-Schritt: `index.html` im Browser öffnen oder den Ord
 - `assets/wojcon.css` – Styles der Startseite
 - `assets/fonts/` – Anton und Anonymous Pro, lokal eingebunden (SIL Open Font License, Lizenztexte liegen daneben)
 - `assets/fonts.css` – Raleway (CI-Schrift, eingebettet)
+- `.htaccess` – erzwingt HTTPS und www: alles wird per 301 auf https://www.wojcon.de weitergeleitet
 - `assets/musiktipps.js` – Musiktipp-Rotation (ca. 5 Songs, zufällig je Seitenaufruf): nur diese Datei ändern und hochladen
 - `assets/brand/` – Figürchen-Ablauf und Logo-Konstruktion (Vektor, aus der CI)
 - `downloads/` – kostenlose TIMWOOD-Academy-Vorlagen
