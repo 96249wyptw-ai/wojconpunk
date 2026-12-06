@@ -1,17 +1,26 @@
 /* ============================================================
-   WOJcon MUSIKTIPPS – woche für woche pflegen.
-   Einfach OBEN (neuester zuerst) einen neuen Block ergänzen:
+   WOJcon MUSIKTIPPS – die Rotation (ca. 5 Songs)
+
+   Bei jedem Seitenaufruf zeigt die Website zufällig einen Song
+   aus dieser Liste. Mit den Pfeilen kann man weiterblättern.
+
+   PFLEGEN: Nur diese eine Datei ändern und hochladen
+   (IONOS-Dateimanager oder direkt auf GitHub bearbeiten).
+   Die restliche Website bleibt unberührt.
+
+   Ein Song = ein Block in geschweiften Klammern, durch Komma
+   getrennt. Alles in "Anführungszeichen". Vorlage:
 
    {
-     woche: "KW 48 · November 2026",
+     woche: "",          // optional, z. B. "KW 49 · Dezember 2026" – leer lassen = kein Etikett
      artist: "…",
-     title: "…",
+     title: "„…“",
      meta: "LP/Single … · Label · Genre",
      note: "kurzer Kommentar …",
      links: [ { t: "Spotify", u: "https://open.spotify.com/…" },
               { t: "YouTube", u: "https://www.youtube.com/…" } ],
-     playlist: ""   // optional: öffentliche Spotify-Playlist-URL -> Button „Zur Spotify-Playlist"
-   }
+     playlist: ""        // optional: öffentliche Spotify-Playlist -> Button
+   },
    ============================================================ */
 var MUSIKTIPPS = [
   {
