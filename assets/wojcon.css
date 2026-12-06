@@ -478,3 +478,7 @@ h2{font-size:clamp(30px,3.4vw,44px)}
   .photo--sign{width:110px; margin-top:0}
 }
 .photo--tilt img{aspect-ratio:1/1; object-position:35% 30%}
+
+/* SEO: Thema als Teil der H1, sieht aus wie die bisherige Kicker-Zeile */
+.hero h1 .h1-topic{font-family:var(--mono); font-weight:700; font-size:14px; line-height:1.4; letter-spacing:.08em; text-transform:uppercase; color:var(--yellow); margin:0 0 18px}
+.hero h1 .h1-topic::before{content:"// "; color:#fff}

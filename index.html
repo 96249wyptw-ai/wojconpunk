@@ -11,6 +11,11 @@
 <meta property="og:url" content="https://www.wojcon.de/" />
 <meta property="og:image" content="https://www.wojcon.de/assets/bengalo.jpg" />
 <meta name="theme-color" content="#121212" />
+<link rel="canonical" href="https://www.wojcon.de/" />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:site_name" content="WOJcon" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="author" content="Jörg Wojtun" />
 <link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
 <link rel="preload" href="assets/fonts/anton.woff" as="font" type="font/woff" crossorigin />
 <link rel="stylesheet" href="assets/fonts.css" />
@@ -38,7 +43,14 @@
       "image": "https://www.wojcon.de/assets/bengalo.jpg",
       "email": "kontakt@wojcon.de",
       "telephone": "+49-228-92669692",
-      "areaServed": "Bonn, Rheinland, Deutschland",
+      "areaServed": [
+        { "@type": "City", "name": "Bonn" },
+        { "@type": "AdministrativeArea", "name": "Rhein-Sieg-Kreis" },
+        { "@type": "AdministrativeArea", "name": "Rheinland" },
+        { "@type": "Country", "name": "Deutschland" }
+      ],
+      "serviceType": ["Lean-Beratung", "Prozessoptimierung", "Wertstromanalyse", "5S-Workshops", "Logistik- und Produktionsplanung", "ISO 9001:2026 Gap-Check und Auditvorbereitung", "Serienanlauf für Hardware-Startups"],
+      "knowsAbout": ["Lean Management", "TIMWOOD", "DOWNTIME", "5S", "Wertstromanalyse", "Six Sigma", "A3", "8D", "ISO 9001:2026", "ISO 14001", "BAFA-Förderung Unternehmensberatung"],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Wolbersacker 10",
@@ -49,7 +61,8 @@
       "founder": { "@id": "https://www.wojcon.de/#joerg" },
       "sameAs": [
         "https://www.linkedin.com/company/80594361",
-        "https://www.instagram.com/woj_con/"
+        "https://www.instagram.com/woj_con/",
+        "https://beratungsnetzwerkmittelstand.de/berater/joerg-wojtun/"
       ]
     },
     {
@@ -57,8 +70,79 @@
       "@id": "https://www.wojcon.de/#joerg",
       "name": "Jörg Wojtun",
       "jobTitle": "Berater für Lean- und Prozessoptimierung",
+      "image": "https://www.wojcon.de/assets/bengalo.jpg",
+      "url": "https://www.wojcon.de/#macher",
       "worksFor": { "@id": "https://www.wojcon.de/#org" },
-      "knowsAbout": ["Lean Management", "TIMWOOD", "5S", "Wertstromanalyse", "Six Sigma", "ISO 9001", "Logistik", "Serienproduktion"]
+      "sameAs": ["https://beratungsnetzwerkmittelstand.de/berater/joerg-wojtun/"],
+      "memberOf": { "@type": "Organization", "name": "BVMW Beratungsnetzwerk Mittelstand", "url": "https://beratungsnetzwerkmittelstand.de/" },
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "name": "Six Sigma Black Belt" },
+        { "@type": "EducationalOccupationalCredential", "name": "Six Sigma Green Belt" },
+        { "@type": "EducationalOccupationalCredential", "name": "Ausbilder (IHK Koblenz)" }
+      ],
+      "knowsAbout": ["Lean Management", "TIMWOOD", "5S", "Wertstromanalyse", "Six Sigma", "ISO 9001:2026", "ISO 14001", "Logistik", "Serienproduktion", "Rapid Problem Solving"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.wojcon.de/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was kostet eine Beratung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das hängt vom Umfang ab. Meist starten wir mit einem Produktions-Check von zwei bis drei Tagen – danach entscheiden Sie, ob und wie es weitergeht. Abgerechnet wird transparent nach Tagessatz oder Paket. Für KMU ist die Beratung über das BAFA förderfähig."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was heißt „beim BAFA registriert“?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ich erfülle die Voraussetzungen, um im BAFA-Programm „Förderung von Unternehmensberatungen für KMU“ förderfähig zu beraten. Ein erheblicher Teil der Kosten kann bezuschusst werden – der Antrag muss aber vor Vertragsschluss gestellt sein. Dabei helfe ich."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie beginnt eine Zusammenarbeit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mit 20 Minuten am Telefon oder per Video. Danach schlage ich einen konkreten ersten Schritt vor – meistens vor Ort. In der Halle sieht man mit bloßem Auge mehr als in jeder Präsentation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wann braucht ein Startup Prozessberatung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spätestens, wenn die ersten echten Aufträge kommen und die Fertigung wachsen muss. Typische Signale: steigender Ausschuss, Terminprobleme, Material, das nie da ist, wo es gebraucht wird. Wer 5S, Wertstrom und One-Piece-Flow von Anfang an mitdenkt, spart sich das teure Umbauen später."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie baut man eine erste Serienproduktion auf?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In vier Schritten: 1. Wertstrom vom Lieferanten bis zum Kunden aufnehmen. 2. Fertigungslayout und Arbeitsplätze gestalten (Ergonomie, 5S). 3. Material- und Bestellprozesse festlegen. 4. Qualitätssicherung und Teststrategie etablieren. Für Hardware-Startups gibt's dafür die Production Rebels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was bringt mir die ISO 9001:2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Norm ist seit dem 16. September 2026 veröffentlicht, für bestehende Zertifikate gilt eine Übergangsfrist von 36 Monaten. Gut gemacht ist ein QM-System kein Papiertiger, sondern das Betriebssystem Ihrer Firma. Ich prüfe, wo Sie stehen, und begleite Sie bis zum Audit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was bedeutet FBAM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "„Freitag – Bock auf Montag.“ Wenn am Freitag alles rundläuft, freut sich am Montag jeder auf gute Arbeit, statt sich über denselben Ärger zu ärgern. Genau dafür optimiere ich Abläufe, Strukturen und Zusammenarbeit."
+          }
+        }
+      ]
     }
   ]
 }
@@ -103,8 +187,7 @@
 <section id="start" class="hero">
   <div class="hero-grid">
     <div class="hero-text">
-      <p class="kicker">Lean- &amp; Prozessberatung · Bonn / Rheinland</p>
-      <h1><span>Bleistift.</span><span>Papier.</span><span><span class="mark">Taten.</span><sup class="fn">*</sup></span></h1>
+      <h1><span class="h1-topic">Lean- &amp; Prozessberatung in Bonn / Rheinland</span><span>Bleistift.</span><span>Papier.</span><span><span class="mark">Taten.</span><sup class="fn">*</sup></span></h1>
       <p class="lead">Ich bin Jörg Wojtun. Ich bringe Fluss in die Produktion von Mittelständlern und Hardware-Startups – mit über 20 Jahren Hallenerfahrung und ohne Folienschlacht.</p>
       <p class="buzz"><s>Synergien heben</s> <s>Mindset-Transformation</s> <s>Quick Wins</s><br /><b>→ Verschwendung finden. Abstellen. Weitermachen.</b></p>
       <div class="hero-ctas">
