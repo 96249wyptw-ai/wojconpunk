@@ -168,15 +168,12 @@
   <div class="bar">
     <a class="logo" href="#start" aria-label="WOJcon – zum Seitenanfang"><img src="assets/logo-header-hell.png" alt="WOJcon" width="560" height="103" /></a>
     <nav class="nav" id="mainNav" aria-label="Hauptnavigation">
-      <a href="#macher">Der Macher</a>
-      <a href="#spektrum">Leistungen</a>
-      <a href="#angebot">Angebot</a>
-      <a href="#portfolio">Portfolio</a>
-      <a href="#netzwerk">Netzwerk</a>
-      <a href="#faq">FAQ</a>
-      <a href="#kontakt">Kontakt</a>
+      <a href="#macher"><span class="nav-num">01</span>Der Macher</a>
+      <a href="#spektrum"><span class="nav-num">02</span>Leistungen</a>
+      <a href="#angebot"><span class="nav-num">03</span>Angebot</a>
+      <a href="#netzwerk"><span class="nav-num">04</span>Netzwerk</a>
     </nav>
-    <a class="header-cta" href="#kontakt">Erstgespräch</a>
+    <a class="header-cta" href="#kontakt"><span class="cta-long">20 Min. </span>Erstgespräch</a>
     <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -192,7 +189,7 @@
       <p class="buzz"><s>Synergien heben</s> <s>Mindset-Transformation</s> <s>Quick Wins</s><br /><b>→ Verschwendung finden. Abstellen. Weitermachen.</b></p>
       <div class="hero-ctas">
         <a class="btn" href="#kontakt">20 Minuten Erstgespräch</a>
-        <a class="btn btn--ghost" href="#spektrum">Was ich mache ↓</a>
+        <a class="link-down" href="#spektrum">Erst mal lesen, was ich mache ↓</a>
       </div>
       <p class="footnote">* In genau dieser Reihenfolge. Und wer gar keinen Bock auf Prozesse hat: <a href="#musiktipp">direkt zum Musiktipp 🎧</a></p>
     </div>
@@ -228,7 +225,7 @@
 </div>
 
 <!-- ============ DER MACHER ============ -->
-<section id="macher" class="anchor">
+<section id="macher" class="anchor" data-kapitel="macher">
   <div class="wrap">
     <div class="macher-grid">
       <div class="macher-text">
@@ -271,7 +268,7 @@
 </section>
 
 <!-- ============ LOGO / SPRECHBLASEN ============ -->
-<section id="sprechblasen" class="talk anchor">
+<section id="sprechblasen" class="talk anchor" data-kapitel="macher">
   <div class="wrap talk-grid">
     <figure class="photo photo--tilt">
       <img src="assets/foto-sprechblasen.jpg" alt="WOJcon-T-Shirts mit den zwei Sprechblasen aus dem Logo" width="1200" height="1600" loading="lazy" />
@@ -294,9 +291,9 @@
 </div>
 
 <!-- ============ LEISTUNGEN ============ -->
-<section id="spektrum" class="section--white anchor">
+<section id="spektrum" class="section--white anchor" data-kapitel="spektrum">
   <div class="wrap">
-    <p class="kicker">02 · Das Spektrum</p>
+    <p class="kicker">02 · Leistungen</p>
     <h2>Was ich mache.</h2>
     <figure class="photo photo--band"><img src="assets/foto-stahl.jpg" alt="Alter gelber Stahlträger mit Nieten und verbogener Strebe" width="1200" height="1600" loading="lazy" style="object-position:50% 62%" /><figcaption>Wo es knirscht, fange ich an.</figcaption></figure>
     <div class="services">
@@ -360,7 +357,7 @@
 </section>
 
 <!-- ============ FORMEL ============ -->
-<section id="formel" class="formula anchor">
+<section id="formel" class="formula anchor" data-kapitel="spektrum">
   <div class="wrap">
     <p class="kicker">Die WOJcon-Formel</p>
     <div class="formula-head"><p class="formula-big" aria-label="E gleich Q mal A">E <i>=</i> Q <i>×</i> A</p><figure class="photo photo--blitz"><img src="assets/foto-blitz.jpg" alt="Gelber Blitz auf Riffelblech" width="1200" height="1600" loading="lazy" /></figure></div>
@@ -374,9 +371,9 @@
 </section>
 
 <!-- ============ ANGEBOT ============ -->
-<section id="angebot" class="anchor">
+<section id="angebot" class="anchor" data-kapitel="angebot">
   <div class="wrap">
-    <p class="kicker">03 · So starten wir</p>
+    <p class="kicker">03 · Angebot – so starten wir</p>
     <div class="angebot-head"><h2>Erst hingucken.<br />Dann anpacken.</h2><figure class="photo photo--sign"><img src="assets/foto-wegweiser.jpg" alt="Gelber Wegweiser mit Pfeil nach links" width="1000" height="1333" loading="lazy" /><figcaption>Hier lang.</figcaption></figure></div>
     <div class="flow">
       <div class="step"><div class="num">1</div><h3>Erstgespräch</h3><p>20 Minuten, Telefon oder Video, kostenlos. Sie erzählen, ich frage nach.</p></div>
@@ -405,9 +402,9 @@
 </section>
 
 <!-- ============ PORTFOLIO ============ -->
-<section id="portfolio" class="section--white anchor">
+<section id="portfolio" class="section--white anchor" data-kapitel="angebot">
   <div class="wrap">
-    <p class="kicker">04 · Portfolio &amp; Ausbildung</p>
+    <p class="kicker">03 · Angebot – Portfolio &amp; Ausbildung</p>
     <h2>Praxis statt Referenzfolie.</h2>
     <div class="tabs" role="tablist">
       <button class="tab-btn active" data-tab="tab-portfolio" role="tab" aria-selected="true" aria-controls="tab-portfolio">Portfolio</button>
@@ -446,9 +443,9 @@
 </section>
 
 <!-- ============ NETZWERK ============ -->
-<section id="netzwerk" class="anchor">
+<section id="netzwerk" class="anchor" data-kapitel="netzwerk">
   <div class="wrap">
-    <p class="kicker">05 · Netzwerk</p>
+    <p class="kicker">04 · Netzwerk</p>
     <h2>Zwei Baustellen.<br />Ein Kopf.</h2>
     <div class="net">
       <article class="net-card net-card--rebels anchor" id="rebels">
@@ -462,7 +459,7 @@
         </ul>
         <p class="cases"><strong>Schon gemeinsam gebaut:</strong> The Oater (OIY Solutions, Haferdrink-Maschine für die Gastro), Coturn (tragbarer Plattenspieler), smarter Bürostuhl mit Vintus.</p>
         <div class="actions">
-          <a class="btn" href="mailto:productionrebels@wojcon.de">Idee vorstellen</a>
+          <a class="link-arrow" href="mailto:productionrebels@wojcon.de">Idee vorstellen →</a>
           <a class="link-arrow" href="https://production-rebels.com/" target="_blank" rel="noopener">production-rebels.com ↗</a>
         </div>
       </article>
@@ -482,7 +479,7 @@
         </ul>
         <p class="cases">Workbook, Trainerfolien, Workshop-Karten, Videokurs und Teamlizenz: auf Anfrage.</p>
         <div class="actions">
-          <a class="btn btn--dark" href="#kontakt">Interesse melden</a>
+          <a class="link-arrow" href="mailto:kontakt@wojcon.de?subject=TIMWOOD%20Academy">Interesse melden →</a>
           <a class="link-arrow" href="https://timwood.de/" target="_blank" rel="noopener">timwood.de ↗</a>
         </div>
       </article>
@@ -491,9 +488,9 @@
 </section>
 
 <!-- ============ FAQ ============ -->
-<section id="faq" class="section--white anchor">
+<section id="faq" class="section--white anchor" data-kapitel="netzwerk">
   <div class="wrap">
-    <p class="kicker">06 · Fragen &amp; Antworten</p>
+    <p class="kicker">04 · Netzwerk – Fragen &amp; Antworten</p>
     <h2 class="with-bubbles">Klartext. <svg class="bub-ico" aria-hidden="true"><use href="#bubbles"/></svg></h2>
     <div class="faq">
       <details>
@@ -529,7 +526,7 @@
 </section>
 
 <!-- ============ WARUM WOJCON? ============ -->
-<section id="warum" class="why anchor">
+<section id="warum" class="why anchor" data-kapitel="netzwerk">
   <div class="wrap">
     <p class="kicker">Warum eigentlich WOJcon?</p>
     <h2>Buchstabier mal.</h2>
@@ -553,7 +550,7 @@
 </section>
 
 <!-- ============ MUSIKTIPP ============ -->
-<section id="musiktipp" class="music anchor">
+<section id="musiktipp" class="music anchor" data-kapitel="netzwerk">
   <div class="wrap">
     <div class="music-card">
       <div class="vinyl" aria-hidden="true"><span class="label"><svg><use href="#bubbles"/></svg></span></div>
@@ -565,7 +562,7 @@
         <p class="music-week" id="musicWeek"></p>
         <p class="music-note" id="musicNote"></p>
         <div class="music-links" id="musicLinks"></div>
-        <a class="btn" id="musicPlaylist" href="#" target="_blank" rel="noopener" style="display:none">🎧 Zur Spotify-Playlist</a>
+        <a class="link-arrow" id="musicPlaylist" href="#" target="_blank" rel="noopener" style="display:none">🎧 Zur Spotify-Playlist</a>
       </div>
       <div class="music-nav" id="musicNav">
         <button type="button" id="musicPrev" aria-label="Vorheriger Musiktipp">‹</button>
@@ -579,9 +576,10 @@
 <!-- ============ KONTAKT ============ -->
 <section id="kontakt" class="contact anchor">
   <div class="wrap">
-    <p class="kicker">07 · Kontakt</p>
+    <p class="kicker">Erstgespräch</p>
     <div class="contact-head"><h2>Genug gelesen?</h2><svg class="bub-big" aria-hidden="true"><use href="#bubbles"/></svg></div>
-    <p class="lead">Rufen Sie an oder schreiben Sie. 20 Minuten reichen für den ersten Schritt – Produktions-Check, ISO 9001:2026 oder Ihre Hardware-Idee.</p>
+    <p class="lead">20 Minuten, Telefon oder Video, kostenlos. Reicht für den ersten Schritt – Produktions-Check, ISO 9001:2026 oder Ihre Hardware-Idee.</p>
+    <p class="contact-cta"><a class="btn" href="mailto:kontakt@wojcon.de?subject=20-Minuten-Erstgespr%C3%A4ch&amp;body=Hallo%20J%C3%B6rg%2C%0A%0Aich%20h%C3%A4tte%20gern%20ein%20Erstgespr%C3%A4ch.%0AThema%3A%20%0APasst%20mir%20am%20besten%3A%20%0ATelefon%3A%20">20 Minuten Erstgespräch anfragen</a></p>
     <div class="contact-grid">
       <div>
         <a class="big-link" href="tel:+4922892669692">0228 – 92669692</a>
@@ -728,12 +726,13 @@
 
   /* Aktiver Menüpunkt */
   var navLinks = Array.prototype.slice.call(document.querySelectorAll("#mainNav a"));
-  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute("href")); }).filter(Boolean);
+  var sections = Array.prototype.slice.call(document.querySelectorAll("section[data-kapitel], #kontakt"));
   if ("IntersectionObserver" in window && sections.length){
     var io = new IntersectionObserver(function(entries){
       entries.forEach(function(e){
         if (e.isIntersecting){
-          navLinks.forEach(function(a){ a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id); });
+          var k = e.target.getAttribute("data-kapitel") || "";
+          navLinks.forEach(function(a){ a.classList.toggle("active", a.getAttribute("href") === "#" + k); });
         }
       });
     }, {rootMargin:"-35% 0px -55% 0px"});

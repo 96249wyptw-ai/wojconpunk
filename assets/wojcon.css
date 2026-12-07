@@ -517,3 +517,21 @@ h2{font-size:clamp(30px,3.4vw,44px)}
   #angebot .photo--sign{width:140px; top:0; opacity:.85}
   #angebot .angebot-head h2{max-width:calc(100% - 150px)}
 }
+
+/* ===== Eine Hauptaktion: 20 Minuten Erstgespräch (Header, Hero, Kontakt) ===== */
+.nav-num{color:var(--yellow); opacity:.7; margin-right:6px; font-weight:400}
+.nav a.active .nav-num{opacity:1}
+.link-down{font-family:var(--mono); font-weight:700; font-size:15px; color:#fff; text-decoration:none; border-bottom:2px solid var(--yellow); padding-bottom:2px; align-self:center}
+.link-down:hover{color:var(--yellow)}
+.hero-ctas{align-items:center; gap:28px}
+.contact-cta{margin-top:26px}
+.contact-cta .btn{background:var(--ink); color:var(--yellow); border-color:var(--ink); box-shadow:4px 4px 0 var(--white); font-size:18px; padding:18px 26px}
+.contact-cta .btn:hover{box-shadow:6px 6px 0 var(--white)}
+.music .link-arrow{color:var(--yellow)}
+@media (max-width:980px){
+  .header-cta{display:inline-block; margin-left:auto; padding:7px 10px; font-size:13px}
+  .burger{margin-left:8px; flex:0 0 44px}
+  .logo{min-width:0; flex:0 1 auto}
+  .nav .nav-num{display:inline-block; width:34px}
+}
+@media (max-width:420px){ .cta-long{display:none} }
